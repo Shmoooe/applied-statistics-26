@@ -2,14 +2,14 @@
 My submission for Applied Statistics.
 
 In this repository, you will find 4 files:
-    - .gitignore
-    - AGENTS.md
-    - README.md
-    - problems.ipynb
+- .gitignore
+- AGENTS.md
+- README.md
+- problems.ipynb
 
 ### problems.ipynb
 
-The primary file is ``problems.ipynb``. To run the notebook, I recommend using Microsoft's [Visual Studio Code](https://code.visualstudio.com/download) alongside a recent version of [Anaconda](https://www.anaconda.com/installation-success?source=installer)
+The primary file is ``problems.ipynb``. To run the notebook, I recommend using Microsoft's [Visual Studio Code](https://code.visualstudio.com/download) alongside a recent version of [Anaconda](https://www.anaconda.com/installation-success?source=installer).
 
 the notebook contains four problems demonstrating the topics covered in Ian McCloughlin's Applied Statistics module. It centres around the Iris dataset which I have imported using ``sklearn.datasets``. I have included comments throughout so that others may follow along.
 
